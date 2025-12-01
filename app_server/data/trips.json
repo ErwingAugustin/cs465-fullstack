@@ -1,0 +1,29 @@
+[
+  {
+    "code": "TR001",
+    "name": "Island Hopping in the Maldives",
+    "duration": "7 Days",
+    "group": "2-4 people",
+    "price": "5,500 USD",
+    "image": "images/Island Hopping in the Maldives.jpg", 
+    "blurb": "Explore stunning white-sand beaches, crystal clear waters, and private bungalows with an all-inclusive package."
+  },
+  {
+    "code": "TR002",
+    "name": "European Historical Tour",
+    "duration": "14 Days",
+    "group": "4-8 people",
+    "price": "3,200 USD",
+    "image": "images/europetour.jpg", 
+    "blurb": "Visit Rome, Paris, and London, seeing all the major historical sites and enjoying local cuisine."
+  },
+  {
+    "code": "TR003",
+    "name": "Mountain Hiking in the Rockies",
+    "duration": "5 Days",
+    "group": "Small Group Adventure",
+    "price": "1,800 USD",
+    "image": "images/rockiemountain.jpg", 
+    "blurb": "An intense but rewarding guided tour through the beautiful Canadian and American Rocky Mountains."
+  }
+]

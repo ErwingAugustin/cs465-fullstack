@@ -7,7 +7,7 @@ var router = express.Router();
 var controller = require('../controllers/travel');
 
 /* GET travel page. */
-// 2. Map the URL path '/travel' to the controller's travel function
-router.get('/travel', controller.travel);
+// 2. FIX: The path must be '/' because app.js already specifies the '/travel' prefix.
+router.get('/', controller.travel);
 
 module.exports = router;

@@ -13,17 +13,17 @@ var hbs = require('hbs'); // ADDED: Import Handlebars library for partials regis
 // Please ensure this file is SAVED and the server is RESTARTED.
 var indexRouter = require('./app_server/routes/index');
 var usersRouter = require('./app_server/routes/users');
-var travelRouter = require('./app_server/routes/travel'); // <-- New Import
+var travelRouter = require('./app_server/routes/travel'); 
 
 var app = express();
 
 // View engine setup
 // Set the views directory to app_server/views
-app.set('views', path.join(__dirname, 'app_server', 'views')); // <-- Updated views path
+app.set('views', path.join(__dirname, 'app_server', 'views')); 
 app.set('view engine', 'hbs');
 
 // Register the partials directory so Handlebars can find header.hbs and footer.hbs
-hbs.registerPartials(path.join(__dirname, 'app_server', 'views/partials')); // <-- CRITICAL FIX
+hbs.registerPartials(path.join(__dirname, 'app_server', 'views/partials')); 
 
 // Middleware setup
 app.use(logger('dev'));
