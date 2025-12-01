@@ -1,29 +1,32 @@
 [
-  {
-    "code": "TR001",
-    "name": "Island Hopping in the Maldives",
-    "duration": "7 Days",
-    "group": "2-4 people",
-    "price": "5,500 USD",
-    "image": "images/Island Hopping in the Maldives.jpg", 
-    "blurb": "Explore stunning white-sand beaches, crystal clear waters, and private bungalows with an all-inclusive package."
-  },
-  {
-    "code": "TR002",
-    "name": "European Historical Tour",
-    "duration": "14 Days",
-    "group": "4-8 people",
-    "price": "3,200 USD",
-    "image": "images/europetour.jpg", 
-    "blurb": "Visit Rome, Paris, and London, seeing all the major historical sites and enjoying local cuisine."
-  },
-  {
-    "code": "TR003",
-    "name": "Mountain Hiking in the Rockies",
-    "duration": "5 Days",
-    "group": "Small Group Adventure",
-    "price": "1,800 USD",
-    "image": "images/rockiemountain.jpg", 
-    "blurb": "An intense but rewarding guided tour through the beautiful Canadian and American Rocky Mountains."
-  }
+    {
+        "code": "TR001",
+        "name": "Island Hopping in the Maldives",
+        "length": "7 Days",
+        "start": "2025-09-15T00:00:00Z",
+        "resort": "Beachfront Villas",
+        "perPerson": "5,500 USD",
+        "image": "images/Island Hopping in the Maldives.jpg",
+        "description": "Explore stunning white-sand beaches, crystal clear waters, and private bungalows with an all-inclusive package."
+    },
+    {
+        "code": "TR002",
+        "name": "European Historical Tour",
+        "length": "14 Days",
+        "start": "2025-06-01T00:00:00Z",
+        "resort": "Grand Tour Hotels",
+        "perPerson": "3,200 USD",
+        "image": "images/europetour.jpg",
+        "description": "Visit Rome, Paris, and London, seeing all the major historical sites and enjoying local cuisine."
+    },
+    {
+        "code": "TR003",
+        "name": "Mountain Hiking in the Rockies",
+        "length": "5 Days",
+        "start": "2025-08-10T00:00:00Z",
+        "resort": "Rustic Cabins",
+        "perPerson": "1,800 USD",
+        "image": "images/rockiemountain.jpg",
+        "description": "An intense but rewarding guided tour through the beautiful Canadian and American Rocky Mountains."
+    }
 ]
