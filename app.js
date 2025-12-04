@@ -7,13 +7,16 @@ var logger = require('morgan');
 
 // Import 'hbs' (Handlebars) to register partials
 var hbs = require('hbs'); // ADDED: Import Handlebars library for partials registration
-
+// Connect to DB and register models/schema
+require('./app_api/models/db');
 // Require the router files. Note the updated 'app_server/routes' path.
 // The error you are seeing means your application is still looking for the OLD path './routes/index'.
 // Please ensure this file is SAVED and the server is RESTARTED.
 var indexRouter = require('./app_server/routes/index');
 var usersRouter = require('./app_server/routes/users');
 var travelRouter = require('./app_server/routes/travel'); 
+// Create variable for API routes
+var apiRouter = require('./app_api/routes/index');
 
 var app = express();
 
@@ -35,7 +38,9 @@ app.use(express.static(path.join(__dirname, 'public')));
 // Router registration
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
-app.use('/travel', travelRouter); // <-- New Router Usage
+app.use('/travel', travelRouter); 
+// Wire-up API routes
+app.use('/api', apiRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {

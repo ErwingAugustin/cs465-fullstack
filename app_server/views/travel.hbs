@@ -1,35 +1,40 @@
+{{> header}}
 <div class="box">
-    <div>
-        <div class="body">
-            <h1>Travel</h1>
-            <ul id="sites">
-                
-                {{#each trips}}
-                
-                <li>
-                    <a href="/travel/{{this.code}}"><img src="/{{this.image}}" alt="{{this.name}}"></a>
-                    
-                    <h2><a href="/travel/{{this.code}}">{{this.name}}</a></h2>
-                    
-                    <p>
-                        Duration: **{{this.duration}}**
-                        <br>
-                        Group Size: **{{this.group}}**
-                        <br>
-                        Price: **{{this.price}}**
-                    </p>
-                    <p>
-                        {{this.blurb}}
-                    </p>
-                    
-                    <p>
-                        <a href="/travel/{{this.code}}" class="more-info">View Details &raquo;</a>
-                    </p>
-                </li>
-                
-                {{/each}}
-                
-            </ul>
-        </div>
-    </div>
+    <div>
+        <div class="body">
+            <h1>Travel</h1>
+            <ul id="sites">
+                
+                {{#each trips}}
+                
+                <li>
+                    
+                    {{!--  Changed the href target to the API endpoint --}}
+                    <a href="/api/trips/{{this.code}}"><img src="/{{this.image}}" alt="{{this.name}}"></a>
+                    
+                    {{!--  Changed the href target to the API endpoint --}}
+                    <h2><a href="/api/trips/{{this.code}}">{{this.name}}</a></h2>
+                    
+                    <p>
+                        Duration: **{{this.duration}}**
+                        <br>
+                        Group Size: **{{this.group}}**
+                        <br>
+                        Price: **{{this.price}}**
+                    </p>
+                    <p>
+                        {{this.blurb}}
+                    </p>
+                    
+                    <p>
+                        <a href="/travel/{{this.code}}" class="more-info">View Details &raquo;</a>
+                    </p>
+                </li>
+                
+                {{/each}}
+                
+            </ul>
+        </div>
+    </div>
 </div>
+{{> footer}}

@@ -2,9 +2,20 @@
 <html>
   <head>
     <title>{{title}}</title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
+    <link rel='stylesheet' href='/css/style.css' /> 
+    {{! Note: Changed path to '/css/style.css' to match the root 'public' directory setup }}
   </head>
   <body>
-    {{{body}}}
+    
+    {{! START OF CORE TEMPLATE WRAPPERS }}
+    <div id="background">
+      <div id="page">
+    
+        {{{body}}}
+        
+      </div>
+    </div>
+    {{! END OF CORE TEMPLATE WRAPPERS }}
+    
   </body>
 </html>
